@@ -60,10 +60,6 @@ Topics Covered:
 - Deadlock and Starvation
 - Operating System Categories
 - Networking: TCP/IP
-- Network Programming
-- Network Services
-- Network Analysis
-- Network Analysis
 
 ### CS350 - Database Systems
 Topics Covered: 

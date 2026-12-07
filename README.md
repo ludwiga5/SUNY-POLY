@@ -91,16 +91,19 @@ Topics Covered:
 
 ## Languages & Tools
 
-- **C** - CS108, CS220
+- **C** - CS108, CS220, CS330
 - **C++** - CS240
-- **Java, VSCode** - CS249
-- **SQL, mySQL, ERDPlus** - CS350
-- **Compiler** - GCC/G++, Java SDK 24
+- **Java** - CS249
+- **mySQL** - CS350
+- **HTML** - CS330
+
+- **Compilers** - GCC/G++, Java SDK 24
 - **Operating Systems** - UNIX, Windows, MacOS
+- **Editing Tools** - VS Code, neovim
 
 ## Notes
 
 This repository contains academic coursework. Code is provided as-is for educational purposes.
 
 ---
-*Last Updated: Sep 2026
+*Last Updated: Dec 2026

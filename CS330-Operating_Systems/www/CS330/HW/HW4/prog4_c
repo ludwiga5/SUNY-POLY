@@ -12,7 +12,6 @@
 #include <unistd.h>
 #include <time.h>
 #include <sys/time.h> // timeval
-#include <unistd.h>   // sleep()
 #include <sched.h>    // affinity
 
 // prototypes
@@ -72,10 +71,10 @@ int main(void){
 }
 
 void setCpuAffinity(int thread) {
-	cpu_set_t mask;
-	CPU_ZERO(&mask);
-	CPU_SET(thread, &mask);
-	sched_setaffinity(0, sizeof(mask), &mask);
+	cpu_set_t bitset;
+	CPU_ZERO(&bitset);
+	CPU_SET(thread, &bitset);
+	sched_setaffinity(0, sizeof(bitset), &bitset);
 }
 
 void startTimer() {

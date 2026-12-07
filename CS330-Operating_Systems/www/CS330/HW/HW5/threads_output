@@ -1,0 +1,43 @@
+What character should be searched for?
+c
+How many threads should be used? (1-4)
+1
+Enter input filename (Max length=20)
+CS330_1000000
+Start time is: 1791396216 seconds, 346921 microseconds
+End time is: 1791396217 seconds, 533899 microseconds
+
+--- User Execution Output ---
+Search character: c
+Thread used count: 1
+Input file name: CS330_1000000
+Character found 39910 times
+Current elapsed time is 1 seconds, 186978 microseconds
+
+--- Test Cases: ---
+
+--- 5 Runs with each thread count ---
+### 1 Thread ###
+Run 1: Current elapsed time is 0 seconds, 701351 microseconds
+Run 2: Current elapsed time is 1 seconds, 391825 microseconds
+Run 3: Current elapsed time is 1 seconds, 321371 microseconds
+Run 4: Current elapsed time is 0 seconds, 727584 microseconds
+Run 5: Current elapsed time is 0 seconds, 708165 microseconds
+### 2 Threads ###
+Run 1: Current elapsed time is 0 seconds, 683106 microseconds
+Run 2: Current elapsed time is 0 seconds, 645640 microseconds
+Run 3: Current elapsed time is 0 seconds, 761092 microseconds
+Run 4: Current elapsed time is 0 seconds, 679030 microseconds
+Run 5: Current elapsed time is 0 seconds, 719293 microseconds
+### 3 Threads ###
+Run 1: Current elapsed time is 0 seconds, 518057 microseconds
+Run 2: Current elapsed time is 0 seconds, 518936 microseconds
+Run 3: Current elapsed time is 0 seconds, 516388 microseconds
+Run 4: Current elapsed time is 0 seconds, 451421 microseconds
+Run 5: Current elapsed time is 0 seconds, 501935 microseconds
+### 4 Threads ###
+Run 1: Current elapsed time is 0 seconds, 389334 microseconds
+Run 2: Current elapsed time is 0 seconds, 375015 microseconds
+Run 3: Current elapsed time is 0 seconds, 407697 microseconds
+Run 4: Current elapsed time is 0 seconds, 388749 microseconds
+Run 5: Current elapsed time is 0 seconds, 393757 microseconds

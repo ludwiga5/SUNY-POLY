@@ -1,0 +1,8 @@
+Socket successfully created..
+Socket successfully binded..
+Server listening..
+server acccept the client...
+From client: test message to server
+	 To client : returning message to client
+From client: hello!
+	 To client : hi there!

@@ -1,0 +1,4 @@
+NumConsumers: 2
+FileName: input.txt
+WAITED FOR CONSUMER 1 
+WAITED FOR CONSUMER 2 

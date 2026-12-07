@@ -1,0 +1,7 @@
+Socket successfully created..
+connected to the server..
+Enter the string : test message to server
+From Server : returning message to client
+Enter the string : hello!
+From Server : hi there!
+Enter the string : 

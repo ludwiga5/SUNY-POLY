@@ -1,0 +1,30 @@
+What character should be searched for?
+How many threads should be used? (1-4)
+Enter input filename (Max length=20)
+What thread do you want to prioritize? (1-4)
+What nice value will be used on that thread?
+Mode? (1 = threads, 2 = processes)
+
+--- Process default run ---
+Process 2: 3185795 microseconds (count 10015)
+Process 4: 3587233 microseconds (count 9920)
+Process 1: 3595403 microseconds (count 9987)
+Process 3: 3606907 microseconds (count 9988)
+Current elapsed time is 3 seconds, 612448 microseconds
+Start time is: 1792435234 seconds, 907253 microseconds
+End time is: 1792435238 seconds, 519701 microseconds
+
+--- Process priority run ---
+Process 1: 3001313 microseconds (count 9987)
+Process 3: 3162855 microseconds (count 9988)
+Process 2: 3258418 microseconds (count 10015)
+Process 4: 3257766 microseconds (count 9920)
+Current elapsed time is 3 seconds, 270636 microseconds
+Start time is: 1792435238 seconds, 519741 microseconds
+End time is: 1792435241 seconds, 790377 microseconds
+
+--- User Execution Output ---
+Search character: c
+Thread used count: 4
+Input file name: CS330_1000000
+Current elapsed time is 3 seconds, 270636 microseconds

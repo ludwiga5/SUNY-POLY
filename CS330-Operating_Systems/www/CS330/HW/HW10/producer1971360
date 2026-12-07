@@ -1,0 +1,30 @@
+
+Job Ready: work 1, waiting for free consumer
+Current job: work 1
+Sending time: 1794426371.667159695
+Execution time: 0.495846370
+
+Job Ready: work 2, waiting for free consumer
+Current job: work 2
+Sending time: 1794426372.303835525
+Execution time: 0.028771880
+
+Job Ready: work 3, waiting for free consumer
+Current job: work 3
+Sending time: 1794426373.012545488
+Execution time: 0.985359539
+
+Job Ready: work 4, waiting for free consumer
+Current job: work 4
+Sending time: 1794426373.555779010
+Execution time: 0.201168816
+
+Job Ready: work 5, waiting for free consumer
+Current job: work 5
+Sending time: 1794426373.757275483
+Execution time: 0.239333457
+
+Job Ready: work 6, waiting for free consumer
+Current job: work 6
+Sending time: 1794426374.137510533
+Execution time: 1.362480675

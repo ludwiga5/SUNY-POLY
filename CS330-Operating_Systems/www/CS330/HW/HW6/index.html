@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CS330</title>
+<style>
+  :root {
+    --ink: #1c1c1a;
+    --paper: #faf9f6;
+    --line: #d8d5cc;
+    --accent: #2f4d3a;
+    --muted: #6b675e;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    line-height: 1.5;
+  }
+
+  header {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 32px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  header h1 {
+    font-size: 2rem;
+    font-weight: normal;
+    margin: 0 0 8px;
+    letter-spacing: 0.2px;
+  }
+
+  header p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 1rem;
+  }
+
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  section {
+    margin-bottom: 48px;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+    font-weight: normal;
+    margin: 0 0 20px;
+    color: var(--ink);
+  }
+
+  .readme-link {
+    display: block;
+    padding: 16px 4px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    color: var(--ink);
+    font-size: 1.05rem;
+  }
+
+  .readme-link:hover {
+    color: var(--accent);
+  }
+
+  ul.classes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  ul.classes li {
+    border-bottom: 1px solid var(--line);
+  }
+
+  ul.classes li:first-child {
+    border-top: 1px solid var(--line);
+  }
+
+  ul.classes li a {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 16px 4px;
+    text-decoration: none;
+    color: var(--ink);
+    font-size: 1.05rem;
+  }
+
+  ul.classes li a:hover {
+    color: var(--accent);
+  }
+
+  ul.classes li a .arrow {
+    font-family: Arial, sans-serif;
+    color: var(--muted);
+  }
+
+  .user-badge {
+    position: fixed;
+    top: 20px;
+    right: 24px;
+    font-family: Georgia, serif;
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-align: right;
+   }
+
+  footer {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 24px 48px;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  a.back {
+    display: inline-block;
+    margin-bottom: 24px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+
+  a.back:hover {
+    color: var(--accent);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="back" href="../../">&#8592; Homework</a>
+  <h1>CS330</h1>
+</header>
+
+<main>
+  <section>
+    <h2>Homework 6: Scheduling</h2>
+    <ul class="classes">
+	  <p>
+	  Lowering a thread's or process's priority with nice only hurts performance when the CPUs are oversubscribed. I ran four copies of each program at once (16 workers on 8 cores), with only one copy lowering a single worker to nice 19. In the thread version, Thread 1 (nice 19) took 5.45 s while Threads 2-4 finished in about 4.0 s, so the total (5.47 s) was set by the niced thread, since the main thread waits for every thread to join. The control copy with no niced thread finished with all threads between 3.4 and 4.3 s. The process version showed the same pattern: Process 1 (nice 19) took 4.51 s versus 2.8-3.3 s for the others, and the parent's total matched it, while the control copy's processes all finished between 3.0 and 3.3 s. The niced worker finished last only because it got a smaller share of CPU time while other runnable workers competed for the same cores. This shows how cooperating threads or processes can be delayed when the load is unbalanced: a parallel job finishes only when its slowest worker does. Run-to-run variation on the shared server means exact numbers will differ between runs.
+	  </p>
+	  <li> 
+		<a href="HW6_Scheduling_c">
+          <span>Scheduling - Source Code</span>
+          <span class="arrow">&#8594;</span>
+        </a>
+      </li>
+	  <li>
+        <a href="threadA.txt">
+          <span>Threads - Output with Nice +19</span>
+          <span class="arrow">&#8594;</span>
+        </a>
+      </li>
+      <li>
+        <a href="threadB.txt">
+          <span>Threads - Output without Nice</span>
+          <span class="arrow">&#8594;</span>
+        </a>
+      </li>
+	  <li>
+        <a href="procA.txt">
+          <span>Processes - Output with Nice +19</span>
+          <span class="arrow">&#8594;</span>
+        </a>
+      </li>
+      <li>
+        <a href="procB.txt">
+          <span>Processes - Output without Nice</span>
+          <span class="arrow">&#8594;</span>
+        </a>
+      </li>
+	  <li>
+        <a href="CS330_1000000">
+          <span>Input File</span>
+          <span class="arrow">&#8594;</span>
+        </a>
+	  </li></div>
+	</ul>
+  </section>
+</main>
+
+</body>
+<div class="user-badge">
+  Alexander Ludwig<br>
+  ludwiga
+</div>
+</html>
